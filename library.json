@@ -1,0 +1,19 @@
+{
+    "name": "AP_MS5611",
+    "version": "1.0.0",
+    "releaseDate": "2026-03-24",
+    "description": "MS5611/MS5607 barometric pressure and temperature sensor driver for ESP-IDF new I2C master API, with automatic chip type detection",
+    "keywords": ["ms5611", "ms5607", "pressure", "barometer", "temperature", "i2c", "esp-idf", "esp32"],
+    "authors": [
+        {
+            "name": "Petr Adámek"
+        }
+    ],
+    "license": "UNLICENSED",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/valachbastl/AP_MS5611.git"
+    },
+    "frameworks": ["espidf"],
+    "platforms": ["espressif32"]
+}
